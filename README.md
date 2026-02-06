@@ -1,5 +1,3 @@
-:
-
 🚀 Project Title
 
 A small project exploring ideas, experiments, and learning in public.
